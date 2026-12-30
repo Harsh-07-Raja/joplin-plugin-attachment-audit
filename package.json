@@ -1,0 +1,35 @@
+{
+	"name": "joplin-plugin-attachment-audit",
+	"version": "1.0.0",
+	"description": "Find missing, unavailable, and orphaned attachments across your Joplin notes.",
+	"author": "Harsh Raja",
+	"license": "MIT",
+	"scripts": {
+		"dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+		"prepare": "npm run dist",
+		"test": "jest",
+		"typecheck": "tsc --noEmit",
+		"updateVersion": "webpack --env joplin-plugin-config=updateVersion"
+	},
+	"keywords": [
+		"joplin-plugin"
+	],
+	"files": [
+		"publish"
+	],
+	"devDependencies": {
+		"@types/jest": "^29.5.12",
+		"@types/node": "^20.11.0",
+		"chalk": "^4.1.0",
+		"copy-webpack-plugin": "^11.0.0",
+		"fs-extra": "^10.1.0",
+		"glob": "^8.0.3",
+		"jest": "^29.7.0",
+		"tar": "^6.1.11",
+		"ts-jest": "^29.1.2",
+		"ts-loader": "^9.3.1",
+		"typescript": "^5.4.5",
+		"webpack": "^5.91.0",
+		"webpack-cli": "^5.1.4"
+	}
+}

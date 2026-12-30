@@ -1,0 +1,24 @@
+{
+	"manifest_version": 1,
+	"id": "io.github.harsh07raja.attachment-audit",
+	"app_min_version": "3.0",
+	"version": "1.0.0",
+	"name": "Attachment Audit",
+	"description": "Scan your notes for missing, unavailable (not downloaded), and orphaned attachments, with one-click navigation.",
+	"author": "Harsh Raja",
+	"homepage_url": "https://github.com/Harsh-07-Raja/joplin-plugin-attachment-audit",
+	"repository_url": "https://github.com/Harsh-07-Raja/joplin-plugin-attachment-audit",
+	"keywords": [
+		"attachments",
+		"resources",
+		"audit",
+		"broken links",
+		"orphaned"
+	],
+	"categories": [
+		"productivity"
+	],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
