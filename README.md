@@ -6,6 +6,8 @@ A lightweight TypeScript plugin for Joplin Desktop that scans your notes for:
 - **Missing references**: `:/<id>` resource links pointing to resources that no longer exist.
 - **Orphaned resources**: attachments stored in Joplin that are not referenced by any note.
 
+![Attachment Audit panel showing a missing reference in Joplin Desktop](docs/screenshot.png)
+
 ## Usage
 
 1. Open **Tools → Toggle Attachment Audit panel** (or **Tools → Scan notes for attachment issues**).
